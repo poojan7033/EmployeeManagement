@@ -10,7 +10,7 @@ public class HomeController {
 
     @GetMapping("/")
     public String home() {
-        return "This is Employee Management project";
+        return "This is Employee Management project local";
     }
 
     @GetMapping("/welcome")
